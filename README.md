@@ -2,13 +2,15 @@
 
 Turn a PDF or EPUB into printable sheets, covers and binding instructions. By [ALLUSIONS](https://allusions.pages.dev/). See the [Quire product page](https://allusions.pages.dev/quire/) for examples and product details.
 
-## Download Quire 1.2.2
+## Download Quire 1.2.3
 
-**[Download Quire.exe](https://github.com/allusionsafk/quire-download/releases/download/v1.2.2/Quire.exe)** · Windows 10/11, 64-bit · 78,102,766 bytes (about 78 MB)
+**[Download Quire.exe](https://github.com/allusionsafk/quire-download/releases/download/v1.2.3/Quire.exe)** · Windows 10/11, 64-bit · 78,199,299 bytes (about 78 MB)
 
-[Release v1.2.2](https://github.com/allusionsafk/quire-download/releases/tag/v1.2.2) | [SHA256SUMS.txt](https://github.com/allusionsafk/quire-download/releases/download/v1.2.2/SHA256SUMS.txt) | [All releases](https://github.com/allusionsafk/quire-download/releases)
+[Release v1.2.3](https://github.com/allusionsafk/quire-download/releases/tag/v1.2.3) | [SHA256SUMS.txt](https://github.com/allusionsafk/quire-download/releases/download/v1.2.3/SHA256SUMS.txt) | [All releases](https://github.com/allusionsafk/quire-download/releases)
 
 The download above is pinned to this exact version. No installer is needed.
+
+**Using 1.2.2? Please update.** That version can replace a PDF or guide with the same name in the folder you export to.
 
 ### Verify before running
 
@@ -20,13 +22,32 @@ To check the download, open PowerShell in the folder where you saved `Quire.exe`
 Get-FileHash -LiteralPath '.\Quire.exe' -Algorithm SHA256
 ```
 
-The expected SHA-256 for v1.2.2 is:
+The expected SHA-256 for v1.2.3 is:
 
 ```text
-fdb426bf72502e4ce1566fd0fd3be7db55888b0df212f4a736c9c807be407d6a
+cb9e9eb2146d32b7b6f90b6291c955d66146bd9a4edb8065131b1f896806b245
 ```
 
 If the hash differs, do not run the executable. Compare against the checksum on the exact release page and download again from that release if necessary. A matching hash confirms that the bytes match the published asset; it is not a digital signature or a guarantee of safety.
+
+## New in 1.2.3
+
+**Your files are safer**
+- Exporting no longer replaces files that are already in the folder. If a name is taken, Quire saves the new file beside it as "Name (2).pdf". This covers print PDFs, guides and covers made during an export.
+- If an export with several volumes stops partway, a note lists the volumes that finished.
+
+**Books come out right**
+- Automatic cropping measures every page. Before, it checked at most 400, so a wider page in a longer book could lose its edges.
+- EPUB books with a title page now work on PCs with an older Microsoft WebView2. If WebView2 is missing, Quire says what to install.
+- The sheet limit per volume now holds for EPUBs, for several PDFs at once, and when blank flyleaves are added.
+- The print guide gives each volume its own instructions.
+- Automatic scaling fits every page inside the printer's printable area.
+
+**Covers and printing**
+- Covers fold neatly over a range of spine widths, since a glued book rarely matches the estimate.
+- You can save a set of covers for several volumes and use it again.
+- Calibration sheets also check vertical size.
+- Cancelling a print job now says so, and a saved book shows its preview when you open it.
 
 ## New in 1.2.2
 - Turn on "Book title in each label" (Book > Marks) and every printed sheet says which book it belongs to, to help distinguish sheets from different books.
