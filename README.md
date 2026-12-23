@@ -2,6 +2,8 @@
 
 Turn a PDF or EPUB into printable sheets, covers and binding instructions. By [ALLUSIONS](https://allusions.pages.dev/). See the [Quire product page](https://allusions.pages.dev/quire/) for examples and product details.
 
+New to this? Print the [free eight-page practice booklet](https://allusions-quire.pages.dev/practice/), use the [booklet and signature calculator](https://allusions-quire.pages.dev/tools/booklet-calculator/), or read how to print [a PDF](https://allusions-quire.pages.dev/learn/print-pdf-book-at-home/) or [an EPUB](https://allusions-quire.pages.dev/learn/print-epub-as-a-book/) as a book. They work without Quire.
+
 ## Download Quire 1.2.3
 
 **[Download Quire.exe](https://github.com/allusionsafk/quire-download/releases/download/v1.2.3/Quire.exe)** · Windows 10/11, 64-bit · 78,199,299 bytes (about 78 MB)
