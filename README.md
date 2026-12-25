@@ -4,15 +4,15 @@ Turn a PDF or EPUB into printable sheets, covers and binding instructions. By [A
 
 New to this? Print the [free eight-page practice booklet](https://allusions-quire.pages.dev/practice/), use the [booklet and signature calculator](https://allusions-quire.pages.dev/tools/booklet-calculator/), or read how to print [a PDF](https://allusions-quire.pages.dev/learn/print-pdf-book-at-home/) or [an EPUB](https://allusions-quire.pages.dev/learn/print-epub-as-a-book/) as a book. They work without Quire.
 
-## Download Quire 1.2.3
+## Download Quire 1.2.4
 
-**[Download Quire.exe](https://github.com/allusionsafk/quire-download/releases/download/v1.2.3/Quire.exe)** · Windows 10/11, 64-bit · 78,199,299 bytes (about 78 MB)
+**[Download Quire.exe](https://github.com/allusionsafk/quire-download/releases/download/v1.2.4/Quire.exe)** · Windows 10/11, 64-bit · 78,380,567 bytes (about 78 MB)
 
-[Release v1.2.3](https://github.com/allusionsafk/quire-download/releases/tag/v1.2.3) | [SHA256SUMS.txt](https://github.com/allusionsafk/quire-download/releases/download/v1.2.3/SHA256SUMS.txt) | [All releases](https://github.com/allusionsafk/quire-download/releases)
+[Release v1.2.4](https://github.com/allusionsafk/quire-download/releases/tag/v1.2.4) | [SHA256SUMS.txt](https://github.com/allusionsafk/quire-download/releases/download/v1.2.4/SHA256SUMS.txt) | [All releases](https://github.com/allusionsafk/quire-download/releases)
 
 The download above is pinned to this exact version. No installer is needed.
 
-**Using 1.2.2? Please update.** That version can replace a PDF or guide with the same name in the folder you export to.
+**Using 1.2.3 or older? Please update** if your PDFs have highlights, notes, stamps or filled-in forms. Those versions leave them out of the print files. Version 1.2.2 can also replace a PDF or guide with the same name in the folder you export to.
 
 ### Verify before running
 
@@ -24,13 +24,22 @@ To check the download, open PowerShell in the folder where you saved `Quire.exe`
 Get-FileHash -LiteralPath '.\Quire.exe' -Algorithm SHA256
 ```
 
-The expected SHA-256 for v1.2.3 is:
+The expected SHA-256 for v1.2.4 is:
 
 ```text
-cb9e9eb2146d32b7b6f90b6291c955d66146bd9a4edb8065131b1f896806b245
+8fedd20622cc8baac13161b55d560827de53c5beb64e17956fd7255dd1090b1f
 ```
 
 If the hash differs, do not run the executable. Compare against the checksum on the exact release page and download again from that release if necessary. A matching hash confirms that the bytes match the published asset; it is not a digital signature or a guarantee of safety.
+
+## New in 1.2.4
+
+**Notes and form fields are printed**
+- Highlights, notes, stamps and filled-in form fields in a PDF now appear in the print files. Earlier versions left them out without a warning. Items marked as hidden or screen-only stay off the paper.
+- The preview shows form fields, and automatic cropping no longer cuts them off.
+
+**Quire checks its own work**
+- After each export, Quire compares every page with the original and tells you if something is missing, out of place or too close to the paper edge. Your files are ready to use while it checks.
 
 ## New in 1.2.3
 
