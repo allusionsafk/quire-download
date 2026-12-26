@@ -4,11 +4,11 @@ Turn a PDF or EPUB into printable sheets, covers and binding instructions. By [A
 
 New to this? Print the [free eight-page practice booklet](https://allusions-quire.pages.dev/practice/), use the [booklet and signature calculator](https://allusions-quire.pages.dev/tools/booklet-calculator/), or read how to print [a PDF](https://allusions-quire.pages.dev/learn/print-pdf-book-at-home/) or [an EPUB](https://allusions-quire.pages.dev/learn/print-epub-as-a-book/) as a book. They work without Quire.
 
-## Download Quire 1.2.4
+## Download Quire 1.2.5
 
-**[Download Quire.exe](https://github.com/allusionsafk/quire-download/releases/download/v1.2.4/Quire.exe)** · Windows 10/11, 64-bit · 78,380,567 bytes (about 78 MB)
+**[Download Quire.exe](https://github.com/allusionsafk/quire-download/releases/download/v1.2.5/Quire.exe)** · Windows 10/11, 64-bit · 78,406,304 bytes (about 78 MB)
 
-[Release v1.2.4](https://github.com/allusionsafk/quire-download/releases/tag/v1.2.4) | [SHA256SUMS.txt](https://github.com/allusionsafk/quire-download/releases/download/v1.2.4/SHA256SUMS.txt) | [All releases](https://github.com/allusionsafk/quire-download/releases)
+[Release v1.2.5](https://github.com/allusionsafk/quire-download/releases/tag/v1.2.5) | [SHA256SUMS.txt](https://github.com/allusionsafk/quire-download/releases/download/v1.2.5/SHA256SUMS.txt) | [All releases](https://github.com/allusionsafk/quire-download/releases)
 
 The download above is pinned to this exact version. No installer is needed.
 
@@ -24,13 +24,27 @@ To check the download, open PowerShell in the folder where you saved `Quire.exe`
 Get-FileHash -LiteralPath '.\Quire.exe' -Algorithm SHA256
 ```
 
-The expected SHA-256 for v1.2.4 is:
+The expected SHA-256 for v1.2.5 is:
 
 ```text
-8fedd20622cc8baac13161b55d560827de53c5beb64e17956fd7255dd1090b1f
+5bd279141c520c060f1254bad9fab4f3e37e4ad033a6078f5b5b56947f054ade
 ```
 
 If the hash differs, do not run the executable. Compare against the checksum on the exact release page and download again from that release if necessary. A matching hash confirms that the bytes match the published asset; it is not a digital signature or a guarantee of safety.
+
+## New in 1.2.5
+
+**See where your files go**
+- Settings shows the output folder and says whether you chose it. "Use default" goes back to one folder per book.
+- If the folder already has files with the same name, Quire tells you which new file to print. The old ones are still kept.
+- "Open folder" says so when the folder has been moved or deleted, and the cover page has the button too.
+
+**Know what happened to a print**
+- Quire now follows a job after it is sent: how many sides are done, whether the printer has stopped, or that it did not print and the reason Windows gives. Before, it said "Sent" and nothing more.
+- When you print to a PDF, Quire tells you when the file is finished.
+
+**Easier to read**
+- Long folder paths, printer names and file names are no longer cut short on the Book page at the normal window size. On small windows the print area scrolls, so messages stay in view.
 
 ## New in 1.2.4
 
