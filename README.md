@@ -95,3 +95,7 @@ For EPUB books:
 - A search box for cover art, and a card showing the title and author Quire read from your book.
 - Rotated PDF pages no longer print blank, and print files are much smaller.
 - Quire stops before printing if the printer's own Booklet or Multiple Page setting is on.
+
+## Third-party parts
+
+Quire includes PDFium, WebView2, WPF UI and other parts under their own licences. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
